@@ -2,7 +2,7 @@
 
 En la [carpeta](https://github.com/amejia16/Taller4/tree/master/CypressCode) llamada CypressCode, se encuentra el archivo correspondiente de pruebas para la página losestudiantes.co.
 
-Estas pruebas realizan: https://github.com/amejia16/Taller4/tree/master/Gif
+Estas pruebas realizan:
 
 * Seleccionar un evento al azar entre estos:
 * * Hacer click en un link al azar

@@ -12,4 +12,4 @@ Estas pruebas realizan:
 * Realizar el evento
 * Hacer un llamado recursivo a esta misma función hasta que no queden más monkeys.
 
-En la [carpeta](https://github.com/amejia16/Taller4/tree/master/Gif) llamada Gif, se encuentran los archivos correspondientes donde se muestran las pruebas monkey en Android para WOrdpress y Wikipedia
+En la [carpeta](https://github.com/amejia16/Taller4/tree/master/Gif) llamada Gif, se encuentran los archivos correspondientes donde se muestran las pruebas monkey en Android para Wordpress y Wikipedia
